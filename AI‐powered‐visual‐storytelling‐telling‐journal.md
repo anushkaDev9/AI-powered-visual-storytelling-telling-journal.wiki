@@ -1,4 +1,4 @@
-# AI-powered-visual-storytelling-telling-journal
+
 ## Project Description:
 The Visual Storytelling Journal is a web-based Single Page Application (SPA) that transforms users’
 personal photo collections into engaging narrative storybooks. By integrating the Google Vision API,
